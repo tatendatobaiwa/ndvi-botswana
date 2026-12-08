@@ -1,0 +1,33 @@
+{
+  "site": "Pandamatenga, Chobe District",
+  "bbox_wgs84": [
+    25.55,
+    -18.62,
+    25.7,
+    -18.48
+  ],
+  "pixel_m": 20.0,
+  "pre": {
+    "scene": "S2A_T35KLV_20260612T083426_L2A",
+    "date": "2026-06-12",
+    "aoi_clear": 1.0
+  },
+  "post": {
+    "scene": "S2B_T35KLV_20260625T082333_L2A",
+    "date": "2026-06-25",
+    "aoi_clear": 1.0
+  },
+  "dnbr_background_offset": 0.0366,
+  "area_valid_ha": 24929.5,
+  "burned_ha": 4175.2,
+  "burned_pct": 16.75,
+  "severity_ha": {
+    "Enhanced regrowth (high)": 1.0,
+    "Enhanced regrowth (low)": 11.4,
+    "Unburned": 20741.9,
+    "Low severity": 2632.4,
+    "Moderate-low severity": 1497.0,
+    "Moderate-high severity": 45.7,
+    "High severity": 0.0
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "site": "Pandamatenga farms, Chobe District",
+  "bbox_wgs84": [
+    25.55,
+    -18.62,
+    25.7,
+    -18.48
+  ],
+  "crs": "EPSG:32735",
+  "before": {
+    "scene": "S2C_T35KLV_20260411T083100_L2A",
+    "date": "2026-04-11",
+    "aoi_clear": 1.0
+  },
+  "after": {
+    "scene": "S2B_T35KLV_20260824T083432_L2A",
+    "date": "2026-08-24",
+    "aoi_clear": 0.9989
+  },
+  "threshold": 0.2,
+  "area_ha": 24870.1,
+  "mean_ndvi_before": 0.608,
+  "mean_ndvi_after": 0.191,
+  "loss_ha": 23407.5,
+  "gain_ha": 17.4,
+  "stable_ha": 1445.3
+}
